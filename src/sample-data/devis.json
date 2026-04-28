@@ -1,0 +1,81 @@
+{
+  "company": {
+    "logo": "",
+    "name": "AGENCE WEB CREATIVE",
+    "activity": "Création de sites internet et marketing digital",
+    "address": "45 boulevard des Innovations, 75001 Paris",
+    "contact": "Tél. 01 23 45 67 89 • hello@webcreative.fr",
+    "registration": "SIRET 987 654 321 00034 • TVA FR45 987654321 • RCS Paris"
+  },
+  "document": {
+    "type": "DEVIS",
+    "id": "FA-2026-089",
+    "date": "26/04/2026",
+    "validity": "Payable à réception"
+  },
+  "client": {
+    "ref": "CLIENT-TECH-001",
+    "name": "Startup Innovante SAS",
+    "address": "12 rue de la Tech",
+    "city": "33000 Bordeaux",
+    "worksite_address": "Prestation réalisée à distance",
+    "phone": "05 56 00 00 00",
+    "mail": "compta@startup-innovante.fr"
+  },
+  "emitter": {
+    "name": "Agence Web Creative",
+    "address": "45 boulevard des Innovations",
+    "city": "75001 Paris",
+    "phone": "01 23 45 67 89",
+    "mail": "hello@webcreative.fr"
+  },
+  "intro": {
+    "text": "Nous vous remercions de votre confiance. Veuillez trouver ci-dessous le détail de notre prestation.",
+    "work_description": "Objet : Refonte complète du site vitrine et optimisation SEO."
+  },
+  "items": [
+    {
+      "ref": "WEB-01",
+      "title": "Design UX/UI",
+      "description": "Création des maquettes sur Figma pour 5 pages clés",
+      "quantity": "1",
+      "unit": "Forfait",
+      "price": "1 500,00 €",
+      "discount": "10 %",
+      "total": "1 350,00 €"
+    },
+    {
+      "ref": "WEB-02",
+      "title": "Développement React",
+      "description": "Intégration front-end et back-end",
+      "quantity": "5",
+      "unit": "Jours",
+      "price": "450,00 €",
+      "discount": "0 %",
+      "total": "2 250,00 €"
+    },
+    {
+      "ref": "WEB-03",
+      "title": "Hébergement annuel",
+      "description": "Serveur dédié avec maintenance",
+      "quantity": "1",
+      "unit": "An",
+      "price": "200,00 €",
+      "discount": "0 %",
+      "total": "200,00 €"
+    }
+  ],
+  "conditions": {
+    "delay": "Prestation terminée le 20/04/2026.",
+    "payment": "Paiement par virement bancaire sous 30 jours. IBAN : FR76 3000 0000 0000 0000",
+    "tax": "TVA normale à 20% applicable."
+  },
+  "summary": {
+    "subtotal": "3 800,00 €",
+    "discount": "150,00 €",
+    "total_ht": "3 800,00 €",
+    "tax_rate": "20,00 %",
+    "tax_amount": "760,00 €",
+    "total_ttc": "4 560,00 €"
+  }
+}
